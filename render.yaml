@@ -27,4 +27,7 @@ services:
         destination: /index.html
     envVars:
       - key: VITE_API_BASE_URL
-        sync: false
+        fromService:
+          type: web
+          name: roadsafe-india-api
+          envVarKey: RENDER_EXTERNAL_URL

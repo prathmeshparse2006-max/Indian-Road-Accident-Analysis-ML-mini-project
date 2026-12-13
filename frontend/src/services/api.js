@@ -3,13 +3,30 @@ const API_BASE_URL =
   rawBaseUrl && !/^https?:\/\//i.test(rawBaseUrl) ? `https://${rawBaseUrl}` : rawBaseUrl;
 
 async function request(path, options = {}) {
-  const res = await fetch(`${API_BASE_URL}${path}`, {
-    headers: {
-      "Content-Type": "application/json",
-      ...(options.headers || {}),
-    },
-    ...options,
-  });
+  let res;
+  try {
+    res = await fetch(`${API_BASE_URL}${path}`, {
+      headers: {
+        "Content-Type": "application/json",
+        ...(options.headers || {}),
+      },
+      ...options,
+    });
+  } catch (err) {
+    const isLocalFallback =
+      typeof window !== "undefined" &&
+      window.location.hostname !== "localhost" &&
+      window.location.hostname !== "127.0.0.1" &&
+      API_BASE_URL.includes("127.0.0.1");
+    if (isLocalFallback) {
+      throw new Error(
+        `VITE_API_BASE_URL is not configured for this deployed frontend (currently trying ${API_BASE_URL}). Set VITE_API_BASE_URL to your Render backend URL and redeploy.`
+      );
+    }
+    throw new Error(
+      `${err.message || "Failed to fetch"} (${API_BASE_URL}). If hosted on Render free tier, the backend may take ~30-50s to wake from sleep—wait and click Retry.`
+    );
+  }
   if (!res.ok) {
     let message = `API error (${res.status})`;
     try {
