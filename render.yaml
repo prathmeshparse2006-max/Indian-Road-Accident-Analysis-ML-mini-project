@@ -1,0 +1,30 @@
+services:
+  # 1. FastAPI + ML Backend Web Service
+  - type: web
+    name: roadsafe-india-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn src.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.14
+      - key: ALLOWED_ORIGINS
+        value: "*"
+
+  # 2. React + Vite Frontend Static Site
+  - type: web
+    name: roadsafe-india-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_BASE_URL
+        sync: false

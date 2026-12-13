@@ -1,0 +1,5 @@
+road_category,accidents,persons_killed,persons_injured,road_length_km
+National Highways,150958,64772,145868,141344
+State Highways,103538,39277,104370,193741
+Other roads,233211,73126,221203,6257717
+All roads,487707,177175,471441,6592802

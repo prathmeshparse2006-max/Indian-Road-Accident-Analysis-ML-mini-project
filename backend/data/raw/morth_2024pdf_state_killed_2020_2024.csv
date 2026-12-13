@@ -1,0 +1,181 @@
+raw_state,year,killed_24rep,state
+Andhra Pradesh,2020,7039.0,Andhra Pradesh
+Andhra Pradesh,2021,8186.0,Andhra Pradesh
+Andhra Pradesh,2022,8293.0,Andhra Pradesh
+Andhra Pradesh,2023,8137.0,Andhra Pradesh
+Andhra Pradesh,2024,8346.0,Andhra Pradesh
+Arunachal Pradesh,2020,73.0,Arunachal Pradesh
+Arunachal Pradesh,2021,157.0,Arunachal Pradesh
+Arunachal Pradesh,2022,148.0,Arunachal Pradesh
+Arunachal Pradesh,2023,145.0,Arunachal Pradesh
+Arunachal Pradesh,2024,168.0,Arunachal Pradesh
+Assam,2020,2629.0,Assam
+Assam,2021,3036.0,Assam
+Assam,2022,2994.0,Assam
+Assam,2023,3296.0,Assam
+Assam,2024,3351.0,Assam
+Bihar,2020,6699.0,Bihar
+Bihar,2021,7660.0,Bihar
+Bihar,2022,8898.0,Bihar
+Bihar,2023,8873.0,Bihar
+Bihar,2024,9347.0,Bihar
+Chhattisgarh,2020,4606.0,Chhattisgarh
+Chhattisgarh,2021,5371.0,Chhattisgarh
+Chhattisgarh,2022,5834.0,Chhattisgarh
+Chhattisgarh,2023,6166.0,Chhattisgarh
+Chhattisgarh,2024,6945.0,Chhattisgarh
+Goa,2020,223.0,Goa
+Goa,2021,226.0,Goa
+Goa,2022,271.0,Goa
+Goa,2023,290.0,Goa
+Goa,2024,286.0,Goa
+Gujarat,2020,6170.0,Gujarat
+Gujarat,2021,7452.0,Gujarat
+Gujarat,2022,7618.0,Gujarat
+Gujarat,2023,7854.0,Gujarat
+Gujarat,2024,7717.0,Gujarat
+Haryana,2020,4507.0,Haryana
+Haryana,2021,4706.0,Haryana
+Haryana,2022,4915.0,Haryana
+Haryana,2023,4968.0,Haryana
+Haryana,2024,4689.0,Haryana
+Himachal Pradesh,2020,893.0,Himachal Pradesh
+Himachal Pradesh,2021,1052.0,Himachal Pradesh
+Himachal Pradesh,2022,1032.0,Himachal Pradesh
+Himachal Pradesh,2023,889.0,Himachal Pradesh
+Himachal Pradesh,2024,869.0,Himachal Pradesh
+Jharkhand,2020,3044.0,Jharkhand
+Jharkhand,2021,3513.0,Jharkhand
+Jharkhand,2022,3898.0,Jharkhand
+Jharkhand,2023,4173.0,Jharkhand
+Jharkhand,2024,4114.0,Jharkhand
+Karnataka,2020,9760.0,Karnataka
+Karnataka,2021,10038.0,Karnataka
+Karnataka,2022,11702.0,Karnataka
+Karnataka,2023,12321.0,Karnataka
+Karnataka,2024,12390.0,Karnataka
+Kerala,2020,2979.0,Kerala
+Kerala,2021,3429.0,Kerala
+Kerala,2022,4317.0,Kerala
+Kerala,2023,4080.0,Kerala
+Kerala,2024,3880.0,Kerala
+Madhya Pradesh,2020,11141.0,Madhya Pradesh
+Madhya Pradesh,2021,12057.0,Madhya Pradesh
+Madhya Pradesh,2022,13427.0,Madhya Pradesh
+Madhya Pradesh,2023,13798.0,Madhya Pradesh
+Madhya Pradesh,2024,14791.0,Madhya Pradesh
+Maharashtra,2020,11569.0,Maharashtra
+Maharashtra,2021,13528.0,Maharashtra
+Maharashtra,2022,15224.0,Maharashtra
+Maharashtra,2023,15366.0,Maharashtra
+Maharashtra,2024,15715.0,Maharashtra
+Manipur,2020,127.0,Manipur
+Manipur,2021,110.0,Manipur
+Manipur,2022,127.0,Manipur
+Manipur,2023,73.0,Manipur
+Manipur,2024,72.0,Manipur
+Meghalaya,2020,144.0,Meghalaya
+Meghalaya,2021,187.0,Meghalaya
+Meghalaya,2022,162.0,Meghalaya
+Meghalaya,2023,168.0,Meghalaya
+Meghalaya,2024,197.0,Meghalaya
+Mizoram,2020,42.0,Mizoram
+Mizoram,2021,56.0,Mizoram
+Mizoram,2022,113.0,Mizoram
+Mizoram,2023,96.0,Mizoram
+Mizoram,2024,110.0,Mizoram
+Nagaland,2020,53.0,Nagaland
+Nagaland,2021,55.0,Nagaland
+Nagaland,2022,73.0,Nagaland
+Nagaland,2023,86.0,Nagaland
+Nagaland,2024,62.0,Nagaland
+Odisha,2020,4738.0,Odisha
+Odisha,2021,5081.0,Odisha
+Odisha,2022,5467.0,Odisha
+Odisha,2023,5739.0,Odisha
+Odisha,2024,6142.0,Odisha
+Punjab,2020,3898.0,Punjab
+Punjab,2021,4589.0,Punjab
+Punjab,2022,4756.0,Punjab
+Punjab,2023,4829.0,Punjab
+Punjab,2024,4759.0,Punjab
+Rajasthan,2020,9250.0,Rajasthan
+Rajasthan,2021,10043.0,Rajasthan
+Rajasthan,2022,11104.0,Rajasthan
+Rajasthan,2023,11762.0,Rajasthan
+Rajasthan,2024,11790.0,Rajasthan
+Sikkim,2020,47.0,Sikkim
+Sikkim,2021,56.0,Sikkim
+Sikkim,2022,92.0,Sikkim
+Sikkim,2023,57.0,Sikkim
+Sikkim,2024,67.0,Sikkim
+Tamil Nadu,2020,14527.0,Tamil Nadu
+Tamil Nadu,2021,15384.0,Tamil Nadu
+Tamil Nadu,2022,17884.0,Tamil Nadu
+Tamil Nadu,2023,18347.0,Tamil Nadu
+Tamil Nadu,2024,18449.0,Tamil Nadu
+Telangana,2020,6882.0,Telangana
+Telangana,2021,7557.0,Telangana
+Telangana,2022,7559.0,Telangana
+Telangana,2023,7660.0,Telangana
+Telangana,2024,7949.0,Telangana
+Tripura,2020,192.0,Tripura
+Tripura,2021,194.0,Tripura
+Tripura,2022,241.0,Tripura
+Tripura,2023,261.0,Tripura
+Tripura,2024,226.0,Tripura
+Uttarakhand,2020,674.0,Uttarakhand
+Uttarakhand,2021,820.0,Uttarakhand
+Uttarakhand,2022,1042.0,Uttarakhand
+Uttarakhand,2023,1054.0,Uttarakhand
+Uttarakhand,2024,1090.0,Uttarakhand
+Uttar Pradesh,2020,19149.0,Uttar Pradesh
+Uttar Pradesh,2021,21227.0,Uttar Pradesh
+Uttar Pradesh,2022,22595.0,Uttar Pradesh
+Uttar Pradesh,2023,23652.0,Uttar Pradesh
+Uttar Pradesh,2024,24118.0,Uttar Pradesh
+West Bengal,2020,5128.0,West Bengal
+West Bengal,2021,5800.0,West Bengal
+West Bengal,2022,6002.0,West Bengal
+West Bengal,2023,6027.0,West Bengal
+West Bengal,2024,6676.0,West Bengal
+Andaman & Nicobar Islands,2020,14.0,Andaman and Nicobar Islands
+Andaman & Nicobar Islands,2021,20.0,Andaman and Nicobar Islands
+Andaman & Nicobar Islands,2022,19.0,Andaman and Nicobar Islands
+Andaman & Nicobar Islands,2023,24.0,Andaman and Nicobar Islands
+Andaman & Nicobar Islands,2024,29.0,Andaman and Nicobar Islands
+Chandigarh,2020,53.0,Chandigarh
+Chandigarh,2021,96.0,Chandigarh
+Chandigarh,2022,83.0,Chandigarh
+Chandigarh,2023,67.0,Chandigarh
+Chandigarh,2024,75.0,Chandigarh
+D & N Haveli and Daman and Diu,2020,64.0,Dadra and Nagar Haveli and Daman and Diu
+D & N Haveli and Daman and Diu,2021,76.0,Dadra and Nagar Haveli and Daman and Diu
+D & N Haveli and Daman and Diu,2022,90.0,Dadra and Nagar Haveli and Daman and Diu
+D & N Haveli and Daman and Diu,2023,74.0,Dadra and Nagar Haveli and Daman and Diu
+D & N Haveli and Daman and Diu,2024,95.0,Dadra and Nagar Haveli and Daman and Diu
+Delhi,2020,1196.0,Delhi
+Delhi,2021,1239.0,Delhi
+Delhi,2022,1461.0,Delhi
+Delhi,2023,1457.0,Delhi
+Delhi,2024,1551.0,Delhi
+# Jammu and Kashmir,2020,728.0,Jammu and Kashmir
+# Jammu and Kashmir,2021,774.0,Jammu and Kashmir
+# Jammu and Kashmir,2022,805.0,Jammu and Kashmir
+# Jammu and Kashmir,2023,893.0,Jammu and Kashmir
+# Jammu and Kashmir,2024,831.0,Jammu and Kashmir
+Ladakh,2020,,Ladakh
+Ladakh,2021,56.0,Ladakh
+Ladakh,2022,62.0,Ladakh
+Ladakh,2023,59.0,Ladakh
+Ladakh,2024,61.0,Ladakh
+Lakshadweep,2020,0.0,Lakshadweep
+Lakshadweep,2021,1.0,Lakshadweep
+Lakshadweep,2022,2.0,Lakshadweep
+Lakshadweep,2023,0.0,Lakshadweep
+Lakshadweep,2024,0.0,Lakshadweep
+Puducherry,2020,145.0,Puducherry
+Puducherry,2021,140.0,Puducherry
+Puducherry,2022,181.0,Puducherry
+Puducherry,2023,149.0,Puducherry
+Puducherry,2024,218.0,Puducherry

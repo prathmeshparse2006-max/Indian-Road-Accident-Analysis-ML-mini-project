@@ -1,0 +1,149 @@
+raw_state,year,inj_22rep,inj_pop_22rep,state
+Andhra Pradesh,2019,24619.0,27.3,Andhra Pradesh
+Andhra Pradesh,2020,19675.0,21.6,Andhra Pradesh
+Andhra Pradesh,2021,21040.0,39.9,Andhra Pradesh
+Andhra Pradesh,2022,21340.0,40.3,Andhra Pradesh
+Arunachal Pradesh,2019,309.0,22.8,Arunachal Pradesh
+Arunachal Pradesh,2020,185.0,13.5,Arunachal Pradesh
+Arunachal Pradesh,2021,347.0,22.6,Arunachal Pradesh
+Arunachal Pradesh,2022,186.0,12.0,Arunachal Pradesh
+Assam,2019,7473.0,22.3,Assam
+Assam,2020,5269.0,15.6,Assam
+Assam,2021,5763.0,16.4,Assam
+Assam,2022,5637.0,15.9,Assam
+Bihar,2019,7206.0,6.7,Bihar
+Bihar,2020,7016.0,6.5,Bihar
+Bihar,2021,7946.0,6.5,Bihar
+Bihar,2022,7068.0,5.7,Bihar
+Chhattisgarh,2019,13090.0,48.9,Chhattisgarh
+Chhattisgarh,2020,10505.0,38.8,Chhattisgarh
+Chhattisgarh,2021,10683.0,36.2,Chhattisgarh
+Chhattisgarh,2022,11695.0,39.2,Chhattisgarh
+Goa,2019,1448.0,68.4,Goa
+Goa,2020,880.0,40.6,Goa
+Goa,2021,843.0,54.1,Goa
+Goa,2022,1091.0,69.6,Goa
+Gujarat,2019,16258.0,25.1,Gujarat
+Gujarat,2020,12002.0,18.3,Gujarat
+Gujarat,2021,13690.0,19.6,Gujarat
+Gujarat,2022,15089.0,21.4,Gujarat
+Haryana,2019,9362.0,32.7,Haryana
+Haryana,2020,7659.0,26.4,Haryana
+Haryana,2021,8121.0,27.5,Haryana
+Haryana,2022,8519.0,28.5,Haryana
+Himachal Pradesh,2019,4904.0,67.6,Himachal Pradesh
+Himachal Pradesh,2020,3223.0,44.1,Himachal Pradesh
+Himachal Pradesh,2021,3454.0,46.7,Himachal Pradesh
+Himachal Pradesh,2022,4063.0,54.7,Himachal Pradesh
+Jharkhand,2019,3818.0,10.9,Jharkhand
+Jharkhand,2020,3295.0,9.3,Jharkhand
+Jharkhand,2021,3227.0,8.4,Jharkhand
+Jharkhand,2022,3747.0,9.6,Jharkhand
+Karnataka,2019,50447.0,78.9,Karnataka
+Karnataka,2020,39492.0,61.3,Karnataka
+Karnataka,2021,40754.0,61.0,Karnataka
+Karnataka,2022,48154.0,71.6,Karnataka
+Kerala,2019,46055.0,127.1,Kerala
+Kerala,2020,30510.0,83.8,Kerala
+Kerala,2021,36775.0,103.6,Kerala
+Kerala,2022,49307.0,138.4,Kerala
+Madhya Pradesh,2019,52816.0,65.1,Madhya Pradesh
+Madhya Pradesh,2020,46456.0,56.6,Madhya Pradesh
+Madhya Pradesh,2021,48956.0,57.9,Madhya Pradesh
+Madhya Pradesh,2022,55168.0,64.5,Madhya Pradesh
+Maharashtra,2019,28628.0,23.0,Maharashtra
+Maharashtra,2020,19914.0,15.8,Maharashtra
+Maharashtra,2021,23071.0,18.5,Maharashtra
+Maharashtra,2022,27239.0,21.7,Maharashtra
+Manipur,2019,1055.0,39.5,Manipur
+Manipur,2020,663.0,24.6,Manipur
+Manipur,2021,504.0,15.9,Manipur
+Manipur,2022,817.0,25.6,Manipur
+Meghalaya,2019,222.0,7.8,Meghalaya
+Meghalaya,2020,220.0,7.6,Meghalaya
+Meghalaya,2021,263.0,8.0,Meghalaya
+Meghalaya,2022,310.0,9.3,Meghalaya
+Mizoram,2019,56.0,5.1,Mizoram
+Mizoram,2020,68.0,6.1,Mizoram
+Mizoram,2021,65.0,5.3,Mizoram
+Mizoram,2022,107.0,8.7,Mizoram
+Nagaland,2019,246.0,10.0,Nagaland
+Nagaland,2020,286.0,11.5,Nagaland
+Nagaland,2021,380.0,17.3,Nagaland
+Nagaland,2022,291.0,13.1,Nagaland
+Odisha,2019,11177.0,25.7,Odisha
+Odisha,2020,8822.0,20.2,Odisha
+Odisha,2021,9782.0,21.4,Odisha
+Odisha,2022,10302.0,22.4,Odisha
+Punjab,2019,3812.0,12.8,Punjab
+Punjab,2020,2904.0,9.6,Punjab
+Punjab,2021,3072.0,10.1,Punjab
+Punjab,2022,3324.0,10.9,Punjab
+Rajasthan,2019,22979.0,30.3,Rajasthan
+Rajasthan,2020,16769.0,21.8,Rajasthan
+Rajasthan,2021,19344.0,24.4,Rajasthan
+Rajasthan,2022,22293.0,27.8,Rajasthan
+Sikkim,2019,318.0,47.7,Sikkim
+Sikkim,2020,218.0,32.4,Sikkim
+Sikkim,2021,244.0,36.0,Sikkim
+Sikkim,2022,354.0,51.8,Sikkim
+Tamil Nadu,2019,63132.0,89.7,Tamil Nadu
+Tamil Nadu,2020,47618.0,67.4,Tamil Nadu
+Tamil Nadu,2021,55996.0,73.3,Tamil Nadu
+Tamil Nadu,2022,67703.0,88.3,Tamil Nadu
+Telangana,2019,21999.0,,Telangana
+Telangana,2020,18661.0,,Telangana
+Telangana,2021,20107.0,53.3,Telangana
+Telangana,2022,20209.0,53.3,Telangana
+Tripura,2019,816.0,20.7,Tripura
+Tripura,2020,470.0,11.8,Tripura
+Tripura,2021,547.0,13.4,Tripura
+Tripura,2022,541.0,13.2,Tripura
+Uttarakhand,2019,1457.0,13.2,Uttarakhand
+Uttarakhand,2020,854.0,7.7,Uttarakhand
+Uttarakhand,2021,1091.0,9.6,Uttarakhand
+Uttarakhand,2022,1613.0,14.0,Uttarakhand
+Uttar Pradesh,2019,28932.0,12.7,Uttar Pradesh
+Uttar Pradesh,2020,22410.0,9.7,Uttar Pradesh
+Uttar Pradesh,2021,24897.0,10.8,Uttar Pradesh
+Uttar Pradesh,2022,28541.0,12.2,Uttar Pradesh
+West Bengal,2019,11761.0,12.3,West Bengal
+West Bengal,2020,9715.0,10.1,West Bengal
+West Bengal,2021,10454.0,10.7,West Bengal
+West Bengal,2022,12843.0,13.0,West Bengal
+A & N Islands,2019,207.0,35.2,Andaman and Nicobar Islands
+A & N Islands,2020,145.0,24.1,Andaman and Nicobar Islands
+A & N Islands,2021,97.0,24.3,Andaman and Nicobar Islands
+A & N Islands,2022,136.0,33.8,Andaman and Nicobar Islands
+Chandigarh,2019,275.0,13.6,Chandigarh
+Chandigarh,2020,148.0,7.0,Chandigarh
+Chandigarh,2021,172.0,14.2,Chandigarh
+Chandigarh,2022,203.0,16.7,Chandigarh
+D & N Haveli,2019,105.0,22.4,Dadra and Nagar Haveli and Daman and Diu
+D & N Haveli,2020,119.0,13.6,Dadra and Nagar Haveli and Daman and Diu
+D & N Haveli,2021,171.0,15.9,Dadra and Nagar Haveli and Daman and Diu
+D & N Haveli,2022,273.0,23.3,Dadra and Nagar Haveli and Daman and Diu
+Daman & Diu,2019,74.0,19.8,Daman and Diu
+Daman & Diu,2020,,,Daman and Diu
+Daman & Diu,2021,,,Daman and Diu
+Daman & Diu,2022,,,Daman and Diu
+Delhi,2019,5152.0,22.2,Delhi
+Delhi,2020,3662.0,15.4,Delhi
+Delhi,2021,4273.0,20.8,Delhi
+Delhi,2022,5201.0,24.8,Delhi
+Jammu & Kashmir,2019,7532.0,58.9,Jammu and Kashmir
+Jammu & Kashmir,2020,5894.0,45.7,Jammu and Kashmir
+Jammu & Kashmir,2021,6972.0,52.0,Jammu and Kashmir
+Jammu & Kashmir,2022,8372.0,62.0,Jammu and Kashmir
+Ladakh,2019,,,Ladakh
+Ladakh,2020,,,Ladakh
+Ladakh,2021,242.0,81.5,Ladakh
+Ladakh,2022,346.0,115.7,Ladakh
+Lakshadweep,2019,1.0,1.2,Lakshadweep
+Lakshadweep,2020,1.0,1.2,Lakshadweep
+Lakshadweep,2021,6.0,8.8,Lakshadweep
+Lakshadweep,2022,2.0,2.9,Lakshadweep
+Puducherry,2019,1619.0,86.7,Puducherry
+Puducherry,2020,1019.0,52.4,Puducherry
+Puducherry,2021,1099.0,70.0,Puducherry
+Puducherry,2022,1282.0,79.7,Puducherry
